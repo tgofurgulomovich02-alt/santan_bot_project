@@ -1,7 +1,9 @@
 services:
   - type: web
-    name: santan-bot
-    env: python
-    plan: free
-    buildCommand: pip install -r requirements.txt
+    name: santan_bot
+    runtime: python
+    buildCommand: ""
     startCommand: python santan_bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
